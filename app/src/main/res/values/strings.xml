@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">منبه الإيقاظ الأكيد</string>
+    <string name="channel_stage1_name">التنبيه الأول (صوت فقط)</string>
+    <string name="channel_stage2_name">التنبيه الثاني (اهتزاز قوي)</string>
+    <string name="channel_stage3_name">التنبيه الثالث (الإنذار الأقصى)</string>
+</resources>

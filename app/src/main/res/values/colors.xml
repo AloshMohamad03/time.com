@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#0A0B0E</color>
+    <color name="bg_card">#14171F</color>
+    <color name="bg_card_stroke">#252A36</color>
+    <color name="text_primary">#F4F6FA</color>
+    <color name="text_secondary">#9AA4B2</color>
+    <color name="text_muted">#5A6270</color>
+
+    <color name="stage1_bg">#0C0D12</color>
+    <color name="stage1_accent">#F59E0B</color>
+    <color name="stage1_soft">#33F59E0B</color>
+
+    <color name="stage2_bg">#160B04</color>
+    <color name="stage2_accent">#F97316</color>
+    <color name="stage2_soft">#38F97316</color>
+
+    <color name="stage3_bg">#1F0505</color>
+    <color name="stage3_accent">#EF4444</color>
+    <color name="stage3_flash">#4A0909</color>
+    <color name="stage3_soft">#40EF4444</color>
+
+    <color name="ok_green">#10B981</color>
+    <color name="btn_secondary_bg">#1E232E</color>
+    <color name="btn_secondary_stroke">#333A4A</color>
+    <color name="ic_launcher_bg">#0A0B0E</color>
+</resources>
