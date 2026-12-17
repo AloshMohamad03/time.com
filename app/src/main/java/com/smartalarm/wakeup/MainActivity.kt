@@ -367,14 +367,12 @@ class MainActivity : AppCompatActivity() {
 
         val ok = "مفعّل"
         val off = "يحتاج تفعيل"
-        binding.tvPermSummary.text = buildString {
-            append("• الإشعارات: ${if (notifOk) ok else off}
-")
-            append("• المنبه الدقيق: ${if (exactOk) ok else off}
-")
-            append("• استثناء البطارية: ${if (batteryOk) ok else off}
-")
+    binding.tvPermSummary.text = buildString {
+            append("• الإشعارات: ${if (notifOk) ok else off}\n")
+            append("• المنبه الدقيق: ${if (exactOk) ok else off}\n")
+            append("• استثناء البطارية: ${if (batteryOk) ok else off}\n")
             append("• ملء الشاشة فوق القفل: ${if (fullScreenOk) ok else off}")
         }
     }
 }
+
